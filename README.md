@@ -21,5 +21,5 @@ This project provides an automated backup solution for AWS EBS volumes using Ter
 
 1. **Clone the repository**
 ```bash
-git clone <repository-url>
+git clone https://github.com/mumair750/aws-ebs-backup-project
 cd aws-ebs-backup-project
