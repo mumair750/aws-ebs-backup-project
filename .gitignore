@@ -1,0 +1,56 @@
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+terraform.tfvars
+terraform.tfvars.json
+
+# AWS credentials
+**/.aws/
+credentials
+config
+
+# SSH Keys
+*.pem
+*.key
+*.pub
+id_rsa*
+
+# Lambda
+scripts/backup.zip
+*.zip
+
+# Response files
+response.json
+outputs.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
